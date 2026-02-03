@@ -1,0 +1,111 @@
+body {
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  background-color: #fcf8ff; /* Lilás clarinho sólido */
+  color: #5a4a6b;
+  margin: 0;
+  padding: 0;
+}
+
+header {
+  background-color: #ffffff;
+  padding: 1rem 2rem;
+  border-bottom: 1px solid #f0e6f5;
+}
+
+.header-content {
+  display: flex;
+  max-width: 1000px;
+  margin-left: 7px;
+  text-align: left;
+}
+
+.site-name {
+  font-size: 1.1rem;
+  font-weight: 600;
+  color: #d18ab2; /* Rosa antigo */
+  letter-spacing: 1px;
+}
+
+/* Estilo para a âncora dentro do header */
+.site-link {
+  color: inherit;
+  text-decoration: none;
+  padding: 6px 8px;
+  border-radius: 8px;
+  transition: background-color 0.15s ease, transform 0.12s ease, box-shadow 0.12s ease;
+  display: inline-block;
+}
+
+.site-link:hover,
+.site-link:focus {
+  background: linear-gradient(90deg, rgba(209,138,178,0.08), rgba(255,240,248,0.06));
+  outline: none;
+  transform: translateY(-2px);
+  box-shadow: 0 6px 14px rgba(209,138,178,0.08);
+}
+
+.site-link:focus {
+  box-shadow: 0 0 0 4px rgba(209,138,178,0.16);
+}
+
+.welcome-area {
+  text-align: center;
+  padding: 4rem 1rem 2rem;
+}
+
+h1 {
+  font-size: 2rem;
+  font-weight: 300;
+  color: #7c6a8f;
+  margin-bottom: 1.5rem;
+}
+
+.status-badge {
+  display: inline-block;
+  background-color: #f8ebf2; /* Rosa pastel */
+  padding: 0.8rem 1.5rem;
+  border-radius: 8px;
+  font-size: 0.95rem;
+  color: #b56a91;
+  border: 1px solid #f2dae7;
+}
+
+.container {
+  display: flex;
+  gap: 20px;
+  justify-content: center;
+  flex-wrap: wrap;
+  padding: 2rem;
+  max-width: 900px;
+  margin: 0 auto;
+}
+
+.card {
+  background-color: #ffffff;
+  padding: 2rem;
+  border-radius: 12px;
+  width: 300px;
+  box-shadow: 0 4px 15px rgba(209, 138, 178, 0.1);
+  border-top: 4px solid #e1bee7; /* Detalhe lilás no topo */
+  transition: transform 0.2s;
+}
+
+.card:hover {
+  transform: translateY(-5px);
+}
+
+.card h3 {
+  margin-top: 0;
+  color: #d18ab2;
+  font-size: 1.3rem;
+}
+
+.card p {
+  line-height: 1.6;
+  font-size: 0.95rem;
+  color: #7e7487;
+}
+
+#api-message {
+  font-weight: 600;
+}

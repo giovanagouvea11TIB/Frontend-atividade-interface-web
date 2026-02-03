@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Boas-vindas</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <header>
+    <div class="header-content">
+      <span class="site-name"><a href="https://www.youtube.com/watch?v=sO0HTmrNV9k&list=RDsO0HTmrNV9k&start_radio=1" target="_blank" class="site-link" id="site-link" aria-label="Ir para a página inicial">My Dev Space</a></span>
+    </div>
+  </header>
+
+  <main>
+    <section class="welcome-area">
+      <h1>Bem-vindo(a) ao seu portal</h1>
+      <div class="status-badge">
+        Mensagem do dia: <span id="api-message">Carregando...</span>
+      </div>
+    </section>
+
+    <div class="container">
+      <div class="card">
+        <h3>Criatividade</h3>
+        <p>Transforme ideias em código e explore novas possibilidades todos os dias com foco e leveza.</p>
+      </div>
+
+      <div class="card">
+        <h3>Comunidade</h3>
+        <p>Compartilhe conhecimento e cresça junto com outras desenvolvedoras apaixonadas por tecnologia.</p>
+      </div>
+    </div>
+  </main>
+
+  <script>
+    async function getBackendData() {
+      const display = document.getElementById('api-message')
+      try {
+        const response = await fetch('http://localhost:3333')
+        const data = await response.json()
+        display.innerText = data.message
+      } catch (error) {
+        display.innerText = "Backend offline no momento"
+        console.error(error)
+      }
+    }
+
+    getBackendData()
+  </script>
+</body>
+</html>
